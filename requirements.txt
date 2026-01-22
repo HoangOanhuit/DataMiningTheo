@@ -1,0 +1,10 @@
+# chạy lệnh pip install -r requirements.txt
+streamlit
+pandas
+numpy
+Pillow
+pytesseract
+plotly
+scikit-learn
+graphviz
+openpyxl

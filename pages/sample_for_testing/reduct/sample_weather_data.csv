@@ -1,0 +1,15 @@
+Trời,Nhiệt_độ,Ẩm,Gió,Kết_quả
+Nắng,Nóng,Cao,Yếu,N
+Nắng,Nóng,Cao,Mạnh,N
+U_ám,Nóng,Cao,Yếu,P
+Mưa,Ấm,Cao,Yếu,P
+Mưa,Mát,Bình_thường,Yếu,P
+Mưa,Mát,Bình_thường,Mạnh,N
+U_ám,Mát,Bình_thường,Mạnh,P
+Nắng,Ấm,Cao,Yếu,N
+Nắng,Mát,Bình_thường,Yếu,P
+Mưa,Ấm,Bình_thường,Yếu,P
+Nắng,Ấm,Bình_thường,Mạnh,P
+U_ám,Ấm,Cao,Mạnh,P
+U_ám,Nóng,Bình_thường,Yếu,P
+Mưa,Ấm,Cao,Mạnh,N

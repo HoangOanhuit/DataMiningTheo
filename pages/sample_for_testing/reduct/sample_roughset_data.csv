@@ -1,0 +1,8 @@
+Độ_tuổi,Thu_nhập,Sinh_viên,Tín_dụng,Thi_đậu
+≤30,Cao,Không,Tốt,Có
+≤30,Cao,Không,Xuất_sắc,Không
+31-40,Cao,Không,Tốt,Có
+>40,Trung_bình,Không,Tốt,Có
+>40,Thấp,Có,Tốt,Có
+>40,Thấp,Có,Xuất_sắc,Không
+31-40,Thấp,Có,Xuất_sắc,Không
